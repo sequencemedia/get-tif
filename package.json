@@ -24,12 +24,12 @@
     "joi": "^18.3.2",
     "mongoose": "^9.13.1",
     "nconf": "^0.13.0",
-    "sharp": "^0.35.5"
+    "sharp": "^0.35.6"
   },
   "devDependencies": {
     "@babel/core": "7.29.7",
     "@babel/preset-env": "7.29.7",
-    "@sequencemedia/eslint-config-standard": "0.4.7",
+    "@sequencemedia/eslint-config-standard": "0.4.8",
     "eslint": "10.16.0",
     "globals": "^17.14.0"
   },
